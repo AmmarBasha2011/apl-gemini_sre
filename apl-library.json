@@ -1,20 +1,20 @@
 {
-  "name": "gemini_sre",
-  "package": "gemini-sre",
-  "version": "1.0.0",
-  "title": "مكتبة gemini_sre — مكتبة gemini_sre للغة APL للغة APL",
-  "description": "مكتبة gemini_sre للغة APL. كلمات عربية للغة APL تلف حزمة gemini_sre.",
-  "entry": "gemini_sre_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gemini-sre"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gemini_sre"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gemini_sre"
+ "name": "gemini_sre",
+ "package": "gemini-sre",
+ "version": "1.0.0",
+ "title": "مكتبة gemini_sre للغة APL",
+ "description": "مكتبة gemini_sre للغة APL. كلمات عربية للغة APL تلف حزمة gemini_sre.",
+ "entry": "gemini_sre_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gemini-sre"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gemini_sre"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gemini_sre"
 }
