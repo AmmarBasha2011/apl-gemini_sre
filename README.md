@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة gemini_sre للغة APL
 
 مكتبة gemini_sre للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gemini_sre`.
